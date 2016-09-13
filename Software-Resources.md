@@ -1,4 +1,5 @@
-The software resources for WBAI Hackathon 2016 are as follows.
+The software resources for WBAI Hackathon 2016 are as follows.  
+The basic programming language at the hackathon is Python.
 ### [LIS version 2](https://github.com/wbap/WBAI-KB/wiki/LISv2)  
 LIS (Life In Silico) is a framework that makes intelligent agents _live_ in a virtual environment.  
 LIS version 2 uses [Unity Game Engine](https://unity3d.com) for the virtual environment and [OpenAI Gym](https://gym.openai.com) for the learning agent framework. (Specifically speaking, we added a Unity Game Engine _environment_ to OpenAI Gym).  
