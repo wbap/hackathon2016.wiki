@@ -4,7 +4,7 @@ The basic programming language at the hackathon is Python.
 LIS (Life In Silico) is a framework that makes intelligent agents _live_ in a virtual environment.  
 LIS version 2 uses [Unity Game Engine](https://unity3d.com) for the virtual environment and [OpenAI Gym](https://gym.openai.com) for the learning agent framework. (Specifically speaking, we added a Unity Game Engine _environment_ to OpenAI Gym).  
 The use of Unity Game Engine makes the construction of virtual environments easy, while the use of OpenAI Gym makes the construction of learning agents easy.  
-The source code is included in _BriCA-LIS Integration Sample_ below.
+Source Code:https://github.com/stssg526/lis/tree/lisver2
 ### [BriCA](https://wba-initiative.org/wiki/en/brica)  
 BriCA is a software platform designed specifically to join and schedule multiple machine learning algorithms.  
 Source Code: https://github.com/wbap/BriCA1/tree/devel  
