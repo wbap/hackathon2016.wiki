@@ -2,8 +2,10 @@
 
 # 落合チーム(title)
 abst
-image
+
+link2image
 
 # 名尾チーム(title)
 abst
-image
+
+link2image
