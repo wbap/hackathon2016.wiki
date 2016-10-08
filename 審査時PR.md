@@ -1,5 +1,4 @@
 # jumplist
-- foobar
 
 # 落合チーム(title)
 abst
