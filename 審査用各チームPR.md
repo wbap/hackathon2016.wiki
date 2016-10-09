@@ -2,7 +2,7 @@
 - abst
 FristonのFree Energy Principleをニューラルネットで実装しアテンションの調節を行うエージェントを作成した。
 - image
-![](https://www.dropbox.com/s/6ss2nyhft50nu6f/step8000_8100.png?dl=0)
+![](https://raw.githubusercontent.com/KojiOchiai/wba_hack2016/develop/step8000_8100.png)
 
 # 下村チーム (カップとコップの正しい扱い方)
 - 無意識に身体が動くようになるメカニズムの解明　「習うより慣れろ」
