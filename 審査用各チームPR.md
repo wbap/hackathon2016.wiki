@@ -1,7 +1,8 @@
-# 落合チーム (title)
+# 落合チーム (Attention Control)
 - abst
 FristonのFree Energy Principleをニューラルネットで実装しアテンションの調節を行うエージェントを作成した。
 - image
+![](https://www.dropbox.com/s/6ss2nyhft50nu6f/step8000_8100.png?dl=0)
 
 # 下村チーム (カップとコップの正しい扱い方)
 - 無意識に身体が動くようになるメカニズムの解明　「習うより慣れろ」
@@ -18,7 +19,6 @@ FristonのFree Energy Principleをニューラルネットで実装しアテン�
 # 大政チーム (title)
 - abst
 - image
-![](https://www.dropbox.com/s/6ss2nyhft50nu6f/step8000_8100.png?dl=0)
 
 # 大戸チーム (記憶メカニズムを使って脱出ゲーム)
 - ![](https://photos-6.dropbox.com/t/2/AADc3P9C8Pk46jZgQaPVgkLuBECzGB-bfseh_e3kciLEdA/12/552050447/jpeg/32x32/3/1476021600/0/2/exit.jpg/ENH68rUEGAIgAigC/R07G9daQ0LcKBDh3cs1F-EuvF0I7eztF4WeSGQGKD0Y?size_mode=3&dl=0&size=2048x1536)
