@@ -19,6 +19,7 @@
 - image
 
 # 大戸チーム (記憶メカニズムを使って脱出ゲーム)
+下記画像だけだとabstractすぎるかもしれないです(西田)
 - ![](https://photos-6.dropbox.com/t/2/AADc3P9C8Pk46jZgQaPVgkLuBECzGB-bfseh_e3kciLEdA/12/552050447/jpeg/32x32/3/1476021600/0/2/exit.jpg/ENH68rUEGAIgAigC/R07G9daQ0LcKBDh3cs1F-EuvF0I7eztF4WeSGQGKD0Y?size_mode=3&dl=0&size=2048x1536)
 
 # 加藤チーム (title)
