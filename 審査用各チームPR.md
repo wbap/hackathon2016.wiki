@@ -19,8 +19,9 @@
 - image
 
 # 大戸チーム (title)
-- abst
-- image
+# 大戸チーム (title)
+- 記憶メカニズムを使って脱出ゲーム
+- https://www.dropbox.com/s/vxj4rziamvqniql/exit.jpg?dl=0
 
 # 加藤チーム (title)
 - abst
