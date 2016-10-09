@@ -2,6 +2,7 @@
 - abst
 FristonのFree Energy Principleをニューラルネットで実装しアテンションの調節を行うエージェントを作成した。
 - image
+![](https://raw.githubusercontent.com/KojiOchiai/wba_hack2016/develop/network.png)
 ![](https://raw.githubusercontent.com/KojiOchiai/wba_hack2016/develop/step8000_8100.png)
 
 # 下村チーム (カップとコップの正しい扱い方)
