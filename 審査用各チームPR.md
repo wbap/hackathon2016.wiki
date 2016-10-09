@@ -21,7 +21,7 @@
 # 大戸チーム (title)
 # 大戸チーム (title)
 - 記憶メカニズムを使って脱出ゲーム
-- https://www.dropbox.com/s/vxj4rziamvqniql/exit.jpg?dl=0
+- https://www.dropbox.com/s/vxj4rziamvqniql/exit.jpg?
 
 # 加藤チーム (title)
 - abst
