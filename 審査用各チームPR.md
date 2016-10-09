@@ -29,7 +29,7 @@ FristonのFree Energy Principleをニューラルネットで実装しアテン�
 
 # 大澤チーム (title)
 - abst
-- ![](https://www.dropbox.com/s/u18kh3y7d6t77ud/osawa-abst.png?dl=0)
+- ![](https://www.dropbox.com/home?preview=osawa-abst.png&share=1)
 
 # 名尾チーム (title)
 - abst
