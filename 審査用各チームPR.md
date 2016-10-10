@@ -43,7 +43,7 @@ FristonのFree Energy Principleをニューラルネットで実装しアテン�
 - ![](https://github.com/iwawomaru/SAO/blob/master/osawa-abst.png)
 
 # 名尾チーム (title)
-- abst
+- 外部環境、自分の状態、不規則に受ける力の影響を認知し、環境に適応する外形と行動を学習する。
 - image
 
 # 高橋チーム (エージェント同士のインタラクションによるランダムな地形上での戦闘の学習)
