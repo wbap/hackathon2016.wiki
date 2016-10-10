@@ -44,7 +44,7 @@ ARとAIをくみあせて、柴犬をバーチャルに再現してみた
 
 - ![](https://github.com/iwawomaru/SAO/blob/master/osawa-abst.png)
 
-# 名尾チーム (title)
+# 名尾チーム (超人工生命の生存と進化)
 - 我々は、外部環境および自分の状態、不規則に受ける力の影響を認知し、環境に適応する外形と行動を学習することができる超人工生命を作成した。
 - ![](https://github.com/nao0811ta/wbap_v2_img/blob/master/20161010_01.png)
 - ![](https://github.com/nao0811ta/wbap_v2_img/blob/master/2016-10-10%2012.00.48.png)
