@@ -8,8 +8,9 @@ FristonのFree Energy Principleをニューラルネットで実装しアテン�
 - 無意識に身体が動くようになるメカニズムの解明　「習うより慣れろ」
 - image
 
-# 橋本チーム (title)
+# 橋本チーム (HAL2016　柴犬をバーチャルに再現)
 - abst
+ARとAIをくみあせてバーチャルペットを創ってみた
 - image
 
 # 野口チーム (title)
