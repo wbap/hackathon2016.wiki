@@ -11,7 +11,7 @@ FristonのFree Energy Principleをニューラルネットで実装し、アテ�
 # 橋本チーム (バーチャルペット　HAL2016)
 - abst
 ARとAIをくみあせて、柴犬をバーチャルに再現してみた
-![](https://drive.google.com/file/d/0B1qZFOpI_0xBRTVXTHZYcC16RGM/edit)
+![](https://dl.dropboxusercontent.com/u/956358/SS_hal2016.png)
 
 # 野口チーム (title)
 - abst
