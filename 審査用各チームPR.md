@@ -24,7 +24,7 @@ ARとAIをくみあせて、柴犬をバーチャルに再現してみた
 # 大戸チーム (記憶メカニズムを使って脱出ゲーム)
 - ![](https://photos-6.dropbox.com/t/2/AADc3P9C8Pk46jZgQaPVgkLuBECzGB-bfseh_e3kciLEdA/12/552050447/jpeg/32x32/3/1476021600/0/2/exit.jpg/ENH68rUEGAIgAigC/R07G9daQ0LcKBDh3cs1F-EuvF0I7eztF4WeSGQGKD0Y?size_mode=3&dl=0&size=2048x1536)
 
-# 加藤チーム (title)
+# 加藤チーム (マルチエージェントの狩猟行動学習)
 - エージェントを複数用意することで逃げる餌を追い詰めるような学習を行わせる。また、報酬の与え方によるエージェントの行動に変化が生じることを期待する。
 - image
 
