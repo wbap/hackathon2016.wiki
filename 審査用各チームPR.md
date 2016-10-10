@@ -25,7 +25,7 @@ ARとAIをくみあせて、柴犬をバーチャルに再現してみた
 - ![](https://photos-6.dropbox.com/t/2/AADc3P9C8Pk46jZgQaPVgkLuBECzGB-bfseh_e3kciLEdA/12/552050447/jpeg/32x32/3/1476021600/0/2/exit.jpg/ENH68rUEGAIgAigC/R07G9daQ0LcKBDh3cs1F-EuvF0I7eztF4WeSGQGKD0Y?size_mode=3&dl=0&size=2048x1536)
 
 # 加藤チーム (title)
-- abst
+- エージェントを複数用意することで逃げる餌を追い詰めるような学習を行わせる。また、報酬の与え方によるエージェントの行動に変化が生じることを期待する。
 - image
 
 # 大澤チーム (前頭前野に着目した脱抑制アキュミュレータと物理シミュレータを用いた強化学習)
