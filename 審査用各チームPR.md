@@ -19,7 +19,7 @@ ARとAIをくみあせて、柴犬をバーチャルに再現してみた
 
 # 大政チーム (記憶と予測を組み合わせた統合モデル)
 - 外部記憶ユニット（MQN）と予測モデル（PredNet）を組み合わせた統合モデルを構築する。過去の記憶を外部記憶ユニットから引き出し、次に向かうべき対象を決定する。さらに予測モデルで移動している対象の異動先を推定して行動する。
-- ![](http://www.slideshare.net/ssuser07aa33/hackathon-161010-pressen)
+- ![](https://github.com/masataka46/hackathon2016/blob/master/hackathon.jpg)
 
 # 大戸チーム (記憶メカニズムを使って脱出ゲーム)
 - ![](https://photos-6.dropbox.com/t/2/AADc3P9C8Pk46jZgQaPVgkLuBECzGB-bfseh_e3kciLEdA/12/552050447/jpeg/32x32/3/1476021600/0/2/exit.jpg/ENH68rUEGAIgAigC/R07G9daQ0LcKBDh3cs1F-EuvF0I7eztF4WeSGQGKD0Y?size_mode=3&dl=0&size=2048x1536)
