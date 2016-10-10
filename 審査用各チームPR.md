@@ -6,7 +6,7 @@ FristonのFree Energy Principleをニューラルネットで実装し、アテ�
 
 # 下村チーム (カップとコップの正しい扱い方)
 - 無意識に身体が動くようになるメカニズムの解明　「習うより慣れろ」
-![](https://drive.google.com/uc?export=view&id=0B86IUoIy95yvc0NkdVNYd05vNUk)
+![](https://drive.google.com/uc?export=view&id=0B86IUoIy95yvWW92RzY1MFg1dWM)
 
 # 橋本チーム (バーチャルペット　HAL2016)
 - abst
