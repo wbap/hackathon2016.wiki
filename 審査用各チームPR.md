@@ -14,8 +14,8 @@ ARとAIをくみあせて、柴犬をバーチャルに再現してみた
 ![](https://dl.dropboxusercontent.com/u/956358/SS_hal2016.png)
 
 # 野口チーム (title)
-- abst
-- image
+- 途中で重みをリセットしないまま、Lis上で複数のタスク・ゲームを次から次へ学習するニューラルネットの手法を試す。破壊的干渉を避けながら上手く転移学習を行うことを目標にする。
+- ![](http://i.imgur.com/zcZC3HO.png)
 
 # 大政チーム (title)
 - abst
