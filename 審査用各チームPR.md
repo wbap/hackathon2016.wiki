@@ -1,6 +1,6 @@
 # 落合チーム (Attention Control)
 - abst
-FristonのFree Energy Principleをニューラルネットで実装し、アテンションの調節を行うエージェントを作成した。
+FristonのFree Energy Principleをニューラルネットで実装し、アテンションの調節を行うエージェント(Active Inference Network)を作成した。
 ![](https://raw.githubusercontent.com/KojiOchiai/wba_hack2016/develop/network.png)
 ![](https://raw.githubusercontent.com/KojiOchiai/wba_hack2016/develop/step8000_8100.png)
 
