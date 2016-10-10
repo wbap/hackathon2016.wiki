@@ -18,8 +18,8 @@ ARとAIをくみあせて、柴犬をバーチャルに再現してみた
 - ![](http://i.imgur.com/zcZC3HO.png)
 
 # 大政チーム (title)
-- abst
-- image
+- 記憶と予測を組み合わせたモデルを構築する。
+- ![](http://www.slideshare.net/ssuser07aa33/hackathon-161010-pressen)
 
 # 大戸チーム (記憶メカニズムを使って脱出ゲーム)
 - ![](https://photos-6.dropbox.com/t/2/AADc3P9C8Pk46jZgQaPVgkLuBECzGB-bfseh_e3kciLEdA/12/552050447/jpeg/32x32/3/1476021600/0/2/exit.jpg/ENH68rUEGAIgAigC/R07G9daQ0LcKBDh3cs1F-EuvF0I7eztF4WeSGQGKD0Y?size_mode=3&dl=0&size=2048x1536)
@@ -63,4 +63,3 @@ ARとAIをくみあせて、柴犬をバーチャルに再現してみた
 - 【brain-like】　神経科学的に妥当性のある、Predictive Codingをモデル化したPredNetの利用
 - 【Interesting】　タスクの設定において、「逆走車を異常検知」を適切に設定できたこと
 - 【Amazing】　PredNetが異常値検知性能があることを示すことができ、一般的な空間においても応用できる可能性があることがわかった
-
